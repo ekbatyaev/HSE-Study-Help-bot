@@ -1,0 +1,11 @@
+telegram_bot_token = ""
+ai_token = ""
+api_token_classificator = ""
+command_name = ""
+questions_excel_file_destination = "statistics/questions.xlsx"
+user_database_storage = "user_info/user_database.json"
+RAG_URL = ""
+CLASSIFICATOR_URL = ""
+CLASSIFICATOR_TOKEN = ""
+API_KEY_WITHOUT_RAG = ""
+NOTIFICATION_IDS = ['']

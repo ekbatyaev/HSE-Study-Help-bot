@@ -1,0 +1,6 @@
+aiogram==3.13.1
+requests==2.31.0
+openpyxl==3.1.2
+yandex-cloud-ml-sdk==0.4.0
+python-dateutil==2.8.2
+pytz==2024.1
